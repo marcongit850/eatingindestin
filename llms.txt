@@ -107,6 +107,7 @@ Search by restaurant name, or look for restaurants and food in Destin, Miramar B
 - [Cracker Barrel Destin](https://www.eatingindestin.com/restaurants/cracker-barrel-destin-mid-destin/): American, Southern in Mid-Destin, Destin, Florida.
 - [Crackings](https://www.eatingindestin.com/restaurants/crackings-mid-destin/): American, Southern in Mid-Destin, Destin, Florida.
 - [Crafty Siren](https://www.eatingindestin.com/restaurants/crafty-siren-destin-harbor/): American in Destin Harbor, Destin, Florida.
+- [Crispy Cones](https://www.eatingindestin.com/restaurants/crispy-cones-mid-destin/): Dessert in Mid-Destin, Destin, Florida.
 - [Crumbl Cookies](https://www.eatingindestin.com/restaurants/crumbl-cookies-destin-commons/): Dessert in Destin Commons, Destin, Florida.
 - [Culver's Miramar Beach](https://www.eatingindestin.com/restaurants/culver-s-miramar-beach-miramar-beach/): American in Miramar Beach, Destin, Florida.
 - [Dat Burrito Place](https://www.eatingindestin.com/restaurants/dat-burrito-place-destin-commons/): Mexican in Destin Commons, Destin, Florida.
@@ -154,6 +155,7 @@ Search by restaurant name, or look for restaurants and food in Destin, Miramar B
 - [Island Wing Company Destin](https://www.eatingindestin.com/restaurants/island-wing-company-destin-mid-destin/): American in Mid-Destin, Destin, Florida.
 - [It'sugar Destin Commons](https://www.eatingindestin.com/restaurants/it-sugar-destin-commons-destin-commons/): Dessert, American in Destin Commons, Destin, Florida.
 - [Jackacuda's Seafood & Sushi](https://www.eatingindestin.com/restaurants/jackacuda-s-seafood-and-sushi-destin-harbor/): Seafood, Japanese, Sushi in Mid-Destin, Destin, Florida.
+- [Jalapeño Mexican Grill Express](https://www.eatingindestin.com/restaurants/jalapeno-mexican-grill-express-miramar-beach/): Mexican in Miramar Beach, near Destin, Florida.
 - [Jersey Mike's Subs Destin](https://www.eatingindestin.com/restaurants/jersey-mike-s-subs-destin-mid-destin/): American in Mid-Destin, Destin, Florida.
 - [Jester Mardi Gras Daiquiris](https://www.eatingindestin.com/restaurants/jester-mardi-gras-daiquiris-destin-harbor/): American in Destin Harbor, Destin, Florida.
 - [Jet's Pizza Destin](https://www.eatingindestin.com/restaurants/jet-s-pizza-destin-mid-destin/): Italian, American in Destin Commons, Destin, Florida.
@@ -173,6 +175,7 @@ Search by restaurant name, or look for restaurants and food in Destin, Miramar B
 - [Lone Wolf Pizza Co.](https://www.eatingindestin.com/restaurants/lone-wolf-pizza-co-mid-destin/): Italian, American in Mid-Destin, Destin, Florida.
 - [LongHorn Steakhouse Destin](https://www.eatingindestin.com/restaurants/longhorn-steakhouse-destin-mid-destin/): American in Mid-Destin, Destin, Florida.
 - [Louisiana Lagniappe](https://www.eatingindestin.com/restaurants/louisiana-lagniappe-destin-harbor/): Seafood, Southern in Destin Harbor, Destin, Florida.
+- [Lucky Goat Coffee](https://www.eatingindestin.com/restaurants/lucky-goat-coffee-mid-destin/): Cafe in Mid-Destin, Destin, Florida.
 - [LuLu's Destin](https://www.eatingindestin.com/restaurants/lulu-s-destin-mid-destin/): Seafood, American in Mid-Destin, Destin, Florida.
 - [Mac Shack](https://www.eatingindestin.com/restaurants/mac-shack-destin-commons/): American in Destin Commons, Destin, Florida.
 - [Maple Street Biscuit Company](https://www.eatingindestin.com/restaurants/maple-street-biscuit-company-sandestin/): American, Southern in Sandestin, Miramar Beach, near Destin, Florida.
@@ -203,6 +206,7 @@ Search by restaurant name, or look for restaurants and food in Destin, Miramar B
 - [Pandora's Steakhouse](https://www.eatingindestin.com/restaurants/pandoras-steakhouse-destin-harbor/): American, Seafood in Destin Harbor, Destin, Florida.
 - [Panera Bread Destin](https://www.eatingindestin.com/restaurants/panera-bread-miramar-beach-miramar-beach/): Cafe, American in Mid-Destin, Destin, Florida.
 - [Papa John's Pizza Destin](https://www.eatingindestin.com/restaurants/papa-john-s-pizza-destin-mid-destin/): Italian, American in Mid-Destin, Destin, Florida.
+- [PaPPo's Pizzeria & Pub](https://www.eatingindestin.com/restaurants/pappos-pizzeria-and-pub-mid-destin/): Italian in Mid-Destin, Destin, Florida.
 - [Paris Banh Mi Miramar Beach](https://www.eatingindestin.com/restaurants/paris-banh-mi-miramar-beach-miramar-beach/): Vietnamese, Asian, French in Miramar Beach, near Destin, Florida.
 - [Parlor Doughnuts Destin](https://www.eatingindestin.com/restaurants/parlor-doughnuts-destin-mid-destin/): Dessert, Cafe, American in Mid-Destin, Destin, Florida.
 - [Pascalli Kitchen](https://www.eatingindestin.com/restaurants/pascalli-kitchen-miramar-beach/): Italian in Miramar Beach, near Destin, Florida.
@@ -275,6 +279,7 @@ Search by restaurant name, or look for restaurants and food in Destin, Miramar B
 - [The Pancakery](https://www.eatingindestin.com/restaurants/the-pancakery-mid-destin/): American in Mid-Destin, Destin, Florida.
 - [The Rooftop](https://www.eatingindestin.com/restaurants/the-rooftop-crystal-beach/): Seafood, American in Crystal Beach, Destin, Florida.
 - [The Spice & Tea Exchange](https://www.eatingindestin.com/restaurants/the-spice-and-tea-exchange-destin-commons/): American in Destin Commons, Destin, Florida.
+- [The Stillery](https://www.eatingindestin.com/restaurants/the-stillery-mid-destin/): American in Mid-Destin, Destin, Florida.
 - [The Surf Hut](https://www.eatingindestin.com/restaurants/the-surf-hut-miramar-beach/): Seafood, American in Miramar Beach, Destin, Florida.
 - [The Whale's Tail](https://www.eatingindestin.com/restaurants/the-whale-s-tail-miramar-beach/): Seafood, American in Miramar Beach, near Destin, Florida.
 - [The Wine Bar Grand Boulevard](https://www.eatingindestin.com/restaurants/the-wine-bar-grand-boulevard-grand-boulevard/): American in Grand Boulevard, Miramar Beach, near Destin, Florida.
