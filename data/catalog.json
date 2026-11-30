@@ -3507,6 +3507,64 @@
     "search": "crafty siren destin harbor  harborwalk village | destin american dinner drinks  bar & restaurant crafty siren is a walk-up bar at harborwalk village, at 66 harbor boulevard, selling canned beer, seltzers, and other drinks. crafty siren destin harbor harborwalk village | destin $ $"
   },
   {
+    "slug": "crispy-cones-mid-destin",
+    "name": "Crispy Cones",
+    "area": "Mid-Destin",
+    "areaSlug": "mid-destin",
+    "subarea": "",
+    "label": "Destin | US 98",
+    "address": "16055 Emerald Coast Pkwy Unit 104, Destin, FL 32541, USA",
+    "lat": 30.3874252,
+    "lng": -86.4459179,
+    "phone": "(850) 460-9988",
+    "website": "https://crispycones.com/destin-fl",
+    "price": "",
+    "notes": "Crispy Cones Destin serves soft serve in pastry cones at 16055 Emerald Coast Parkway, Unit 104, across from Henderson Beach State Park.",
+    "hours": "Mon: 2:00 PM - 10:00 PM; Tue: 2:00 PM - 10:00 PM; Wed: 2:00 PM - 10:00 PM; Thu: 2:00 PM - 10:00 PM; Fri: 2:00 PM - 11:00 PM; Sat: 2:00 PM - 11:00 PM; Sun: 2:00 PM - 10:00 PM",
+    "cuisines": [
+      "Dessert"
+    ],
+    "meals": [
+      "Desserts"
+    ],
+    "foods": [
+      "Ice Cream",
+      "Dessert"
+    ],
+    "vibes": [
+      "Fast Casual"
+    ],
+    "category": "Dessert",
+    "outdoor": false,
+    "waterfront": false,
+    "bar": false,
+    "kids": false,
+    "music": false,
+    "laurensFavorite": false,
+    "happyDrinks": false,
+    "happyFood": false,
+    "reservations": false,
+    "groups": false,
+    "facebook": "https://www.facebook.com/czechcrispycones",
+    "instagram": "https://www.instagram.com/crispycones/",
+    "photos": [
+      {
+        "id": null,
+        "src": "/images/restaurants/crispy-cones-mid-destin/01.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/crispy-cones-mid-destin/02.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/crispy-cones-mid-destin/03.jpg"
+      }
+    ],
+    "logo": "/images/restaurants/crispy-cones-mid-destin/logo.png",
+    "search": "crispy cones mid-destin  destin | us 98 dessert desserts ice cream dessert dessert crispy cones destin serves soft serve in pastry cones at 16055 emerald coast parkway, unit 104, across from henderson beach state park. crispy cones destin ice cream pastry cone henderson beach emerald coast parkway "
+  },
+  {
     "slug": "crumbl-cookies-destin-commons",
     "name": "Crumbl Cookies",
     "area": "Destin Commons",
@@ -6178,6 +6236,64 @@
     "search": "jackacuda's seafood & sushi mid-destin  destin | us 98 seafood japanese sushi lunch dinner seafood sushi bar & restaurant jackacuda's seafood & sushi is a casual bar and restaurant in destin harbor with seafood-focused dishes and a relaxed coastal atmosphere. jackacuda's seafood & sushi seafood sushi seafood japanese sushi casual dining bar destin harbor destin harbor $$"
   },
   {
+    "slug": "jalapeno-mexican-grill-express-miramar-beach",
+    "name": "Jalape\u00f1o Mexican Grill Express",
+    "area": "Miramar Beach",
+    "areaSlug": "miramar-beach",
+    "subarea": "",
+    "label": "Market Shops | US 98",
+    "address": "9375 Emerald Coast Pkwy W, Miramar Beach, FL 32550, USA",
+    "lat": 30.3773754,
+    "lng": -86.3319454,
+    "phone": "(850) 502-8170",
+    "website": "https://jalapenomexicangrillexpress.com/",
+    "price": "",
+    "notes": "Jalape\u00f1o Mexican Grill Express serves tacos, burritos, bowls, and Mexican burgers at The Market Shops at Sandestin in Miramar Beach. Order at the counter for dine-in, the covered patio, or takeout.",
+    "hours": "Mon: 11:00 AM - 10:00 PM; Tue: 11:00 AM - 10:00 PM; Wed: 11:00 AM - 10:00 PM; Thu: 11:00 AM - 10:00 PM; Fri: 11:00 AM - 10:00 PM; Sat: 11:00 AM - 10:00 PM; Sun: 11:00 AM - 9:00 PM",
+    "cuisines": [
+      "Mexican"
+    ],
+    "meals": [
+      "Lunch",
+      "Dinner"
+    ],
+    "foods": [
+      "Tacos"
+    ],
+    "vibes": [
+      "Fast Casual"
+    ],
+    "category": "Restaurant",
+    "outdoor": true,
+    "waterfront": false,
+    "bar": false,
+    "kids": false,
+    "music": false,
+    "laurensFavorite": false,
+    "happyDrinks": false,
+    "happyFood": false,
+    "reservations": false,
+    "groups": false,
+    "facebook": "https://www.facebook.com/JalapenoMexicanGrillExpress/",
+    "instagram": "",
+    "photos": [
+      {
+        "id": null,
+        "src": "/images/restaurants/jalapeno-mexican-grill-express-miramar-beach/01.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/jalapeno-mexican-grill-express-miramar-beach/02.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/jalapeno-mexican-grill-express-miramar-beach/03.jpg"
+      }
+    ],
+    "logo": "/images/restaurants/jalapeno-mexican-grill-express-miramar-beach/logo.png",
+    "search": "jalape\u00f1o mexican grill express miramar beach  market shops | us 98 mexican lunch dinner tacos restaurant jalape\u00f1o mexican grill express serves tacos, burritos, bowls, and mexican burgers at the market shops at sandestin in miramar beach. order at the counter for dine-in, the covered patio, or takeout. jalapeno mexican grill express miramar beach market shops tacos burritos patio "
+  },
+  {
     "slug": "jersey-mike-s-subs-destin-mid-destin",
     "name": "Jersey Mike's Subs Destin",
     "area": "Mid-Destin",
@@ -7263,6 +7379,52 @@
     ],
     "logo": null,
     "search": "louisiana lagniappe destin harbor  destin harbor seafood southern lunch dinner seafood restaurant louisiana lagniappe offers a polished dining experience in destin harbor, suited for a nicer dinner, date night, or special occasion. louisiana lagniappe seafood seafood southern fine dining destin harbor destin harbor $$$"
+  },
+  {
+    "slug": "lucky-goat-coffee-mid-destin",
+    "name": "Lucky Goat Coffee",
+    "area": "Mid-Destin",
+    "areaSlug": "mid-destin",
+    "subarea": "",
+    "label": "Destin | US 98",
+    "address": "36150 Emerald Coast Parkway, Suite 107, Destin, FL 32541, USA",
+    "lat": 30.3866057,
+    "lng": -86.4073846,
+    "phone": "(850) 460-9981",
+    "website": "https://luckygoatcoffee.com/pages/city-market",
+    "price": "",
+    "notes": "Lucky Goat Coffee is a cafe at City Market plaza, 36150 Emerald Coast Parkway, Suite 107, in Destin. It serves espresso, cold brew, and pastries, and has free wifi.",
+    "hours": "Mon: 7:00 AM - 6:00 PM; Tue: 7:00 AM - 6:00 PM; Wed: 7:00 AM - 6:00 PM; Thu: 7:00 AM - 6:00 PM; Fri: 7:00 AM - 6:00 PM; Sat: 7:00 AM - 6:00 PM; Sun: 8:00 AM - 6:00 PM",
+    "cuisines": [
+      "Cafe"
+    ],
+    "meals": [
+      "Breakfast",
+      "Lunch"
+    ],
+    "foods": [
+      "Coffee",
+      "Cafe"
+    ],
+    "vibes": [
+      "Casual Dining"
+    ],
+    "category": "Cafe / Coffee",
+    "outdoor": false,
+    "waterfront": false,
+    "bar": false,
+    "kids": false,
+    "music": false,
+    "laurensFavorite": false,
+    "happyDrinks": false,
+    "happyFood": false,
+    "reservations": false,
+    "groups": false,
+    "facebook": "",
+    "instagram": "https://www.instagram.com/luckygoatcitymarket/",
+    "photos": [],
+    "logo": null,
+    "search": "lucky goat coffee mid-destin  destin | us 98 cafe breakfast lunch coffee cafe cafe / coffee lucky goat coffee is a cafe at city market plaza, 36150 emerald coast parkway, suite 107, in destin. it serves espresso, cold brew, and pastries, and has free wifi. lucky goat coffee destin city market espresso cold brew cafe "
   },
   {
     "slug": "lulu-s-destin-mid-destin",
@@ -8980,6 +9142,58 @@
     ],
     "logo": null,
     "search": "papa john's pizza destin mid-destin  destin | us 98 italian american lunch dinner pizza restaurant papa john's pizza destin is a quick pizza option in destin | us 98, convenient for casual meals, takeout, or family dining. papa john's pizza destin pizza italian american fast casual mid-destin destin | us 98 $"
+  },
+  {
+    "slug": "pappos-pizzeria-and-pub-mid-destin",
+    "name": "PaPPo's Pizzeria & Pub",
+    "area": "Mid-Destin",
+    "areaSlug": "mid-destin",
+    "subarea": "",
+    "label": "Destin | US 98",
+    "address": "985 US-98, Unit B, Destin, FL 32541, USA",
+    "lat": 30.3885286,
+    "lng": -86.4765967,
+    "phone": "(850) 842-2606",
+    "website": "https://pappospizzeria.com/",
+    "price": "$$",
+    "notes": "PaPPo's Pizzeria & Pub is at 985 US-98, Unit B, in Destin, next to Cafe Destin. It is the first Florida location and serves craft pizza, with a weekday lunch special and happy hour.",
+    "hours": "Mon: 11:00 AM - 9:00 PM; Tue: 11:00 AM - 9:00 PM; Wed: 11:00 AM - 9:00 PM; Thu: 11:00 AM - 9:00 PM; Fri: 11:00 AM - 10:00 PM; Sat: 11:00 AM - 10:00 PM; Sun: 11:00 AM - 9:00 PM",
+    "cuisines": [
+      "Italian"
+    ],
+    "meals": [
+      "Lunch",
+      "Dinner"
+    ],
+    "foods": [
+      "Pizza",
+      "Sandwiches"
+    ],
+    "vibes": [
+      "Casual Dining",
+      "Bar"
+    ],
+    "category": "Bar & Restaurant",
+    "outdoor": false,
+    "waterfront": false,
+    "bar": true,
+    "kids": false,
+    "music": false,
+    "laurensFavorite": false,
+    "happyDrinks": true,
+    "happyFood": true,
+    "reservations": false,
+    "groups": false,
+    "facebook": "",
+    "instagram": "https://www.instagram.com/pappospizza/",
+    "photos": [
+      {
+        "id": null,
+        "src": "/images/restaurants/pappos-pizzeria-and-pub-mid-destin/01.jpg"
+      }
+    ],
+    "logo": null,
+    "search": "pappo's pizzeria & pub mid-destin  destin | us 98 italian lunch dinner pizza sandwiches bar & restaurant pappo's pizzeria & pub is at 985 us-98, unit b, in destin, next to cafe destin. it is the first florida location and serves craft pizza, with a weekday lunch special and happy hour. pappo's pizzeria pub destin pizza craft beer happy hour us 98 $$"
   },
   {
     "slug": "paris-banh-mi-miramar-beach-miramar-beach",
@@ -13101,6 +13315,67 @@
     ],
     "logo": null,
     "search": "the spice & tea exchange destin commons  destin commons american lunch coffee market cafe / coffee the spice & tea exchange at destin commons sells loose-leaf teas, spices, and brewed tea drinks. the spice & tea exchange coffee market american fast casual destin commons destin commons $"
+  },
+  {
+    "slug": "the-stillery-mid-destin",
+    "name": "The Stillery",
+    "area": "Mid-Destin",
+    "areaSlug": "mid-destin",
+    "subarea": "",
+    "label": "Destin | US 98",
+    "address": "15015 Emerald Coast Pkwy, Destin, FL 32541, USA",
+    "lat": 30.3881178,
+    "lng": -86.4110332,
+    "phone": "(850) 353-2566",
+    "website": "https://www.thestillery.com/locations/destin/",
+    "price": "$$",
+    "notes": "The Stillery is in the former Hooters building at 15015 Emerald Coast Parkway in Destin, in front of Walmart. The official site lists daily live music and a patio.",
+    "hours": "Mon: 11:00 AM - 9:00 PM; Tue: 11:00 AM - 9:00 PM; Wed: 11:00 AM - 9:00 PM; Thu: 11:00 AM - 9:00 PM; Fri: 11:00 AM - 10:00 PM; Sat: 11:00 AM - 10:00 PM; Sun: 11:00 AM - 9:00 PM",
+    "cuisines": [
+      "American"
+    ],
+    "meals": [
+      "Lunch",
+      "Dinner"
+    ],
+    "foods": [
+      "Burgers",
+      "Pizza",
+      "Grill"
+    ],
+    "vibes": [
+      "Casual Dining",
+      "Bar"
+    ],
+    "category": "Bar & Restaurant",
+    "outdoor": true,
+    "waterfront": false,
+    "bar": true,
+    "kids": false,
+    "music": true,
+    "laurensFavorite": false,
+    "happyDrinks": true,
+    "happyFood": true,
+    "reservations": true,
+    "groups": false,
+    "facebook": "",
+    "instagram": "https://www.instagram.com/stillerydestin/",
+    "photos": [
+      {
+        "id": null,
+        "src": "/images/restaurants/the-stillery-mid-destin/01.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/the-stillery-mid-destin/02.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/the-stillery-mid-destin/03.jpg"
+      }
+    ],
+    "logo": null,
+    "search": "the stillery mid-destin  destin | us 98 american lunch dinner burgers pizza grill bar & restaurant the stillery is in the former hooters building at 15015 emerald coast parkway in destin, in front of walmart. the official site lists daily live music and a patio. the stillery destin live music burgers pizza patio former hooters emerald coast parkway $$"
   },
   {
     "slug": "the-surf-hut-miramar-beach",
