@@ -86,7 +86,19 @@ check(
 map_page = (ROOT / "map" / "index.html").read_text(encoding="utf-8")
 directory_filters = directory.split('id="filters"', 1)[1].split('id="result-count"', 1)[0]
 check('data-group="price"' in directory_filters and 'data-param="price"' in directory_filters, "directory should offer a price filter")
-check('id="price"' in map_page and ">Any price</option>" in map_page, "map should offer a price filter")
+map_price = map_page.split('id="price"', 1)[1].split("</form>", 1)[0] if 'id="price"' in map_page else ""
+check(
+    'name="price" value="$"' in map_price
+    and 'name="price" value="$$"' in map_price
+    and 'name="price" value="$$$"' in map_price
+    and 'name="price" value="$$$$"' in map_price
+    and 'type="checkbox"' in map_price
+    and "<select" not in map_price
+    and ">Any price</option>" not in map_page,
+    "map price filter should be checkboxes so more than one level can be on",
+)
+check("getAll" in directory and "prices.join" in directory, "directory chips should restore every selected price from the URL")
+check('dataset.param !== "price"' in (ROOT / "site.js").read_text(encoding="utf-8"), "price chips should toggle without clearing the other prices")
 check('data-hero-flag="waterfront" hidden' not in directory, "Waterfront shows on the directory once listings are tagged")
 check('data-hero-flag="bar" hidden' not in directory, "Bar Scene shows on the directory once listings are tagged")
 check('data-filter-flag="waterfront" hidden' not in map_page, "Waterfront shows on the map once listings are tagged")

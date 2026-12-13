@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import test from "node:test";
-import { FEATURED_ROTATE_MS, GALLERY_WINDOW, describeFilters, featuredIndex, featuredStatusForStep, filtersAreBlank, filtersFromParams, framePins, galleryCountLabel, galleryStart, inGuideFrame, mapListCard, markerPopup, matches, monogram, shouldAutoRotateFeatured, spreadOverlaps, stepFeatured, viewHref } from "../site.js";
+import { FEATURED_ROTATE_MS, GALLERY_WINDOW, describeFilters, featuredIndex, featuredStatusForStep, filtersAreBlank, filtersFromParams, framePins, galleryCountLabel, galleryStart, inGuideFrame, mapListCard, markerPopup, matches, monogram, normalizePriceList, shouldAutoRotateFeatured, spreadOverlaps, stepFeatured, viewHref } from "../site.js";
 
 const restaurants = JSON.parse(readFileSync(new URL("../data/restaurants.json", import.meta.url), "utf8"));
 
@@ -91,6 +91,33 @@ test("price, waterfront, bar, and happy hour query params filter the directory",
   assert.equal(filtersFromParams(new URLSearchParams("price=$$$$$")).price, "");
   const ignored = filtersFromParams(new URLSearchParams("price=free"));
   assert.equal(restaurants.filter((item) => matches(item, { ...blank, ...ignored })).length, restaurants.length);
+
+  const combined = filtersFromParams(new URLSearchParams("price=$,$$"));
+  assert.equal(combined.price, "$,$$");
+  const eitherPrice = restaurants.filter((item) => item.price === "$" || item.price === "$$");
+  const shown = restaurants.filter((item) => matches(item, { ...blank, ...combined }));
+  assert.equal(shown.length, eitherPrice.length);
+  assert.ok(shown.every((item) => item.price === "$" || item.price === "$$"));
+  assert.ok(shown.length < restaurants.length);
+
+  const repeated = filtersFromParams(new URLSearchParams("price=$&price=$$$$"));
+  assert.equal(repeated.price, "$,$$$$");
+  const repeatedRows = restaurants.filter((item) => matches(item, { ...blank, ...repeated }));
+  assert.ok(repeatedRows.every((item) => item.price === "$" || item.price === "$$$$"));
+  assert.equal(repeatedRows.length, restaurants.filter((item) => item.price === "$" || item.price === "$$$$").length);
+
+  assert.equal(normalizePriceList(["$$$$", "$", "free", "$"]), "$,$$$$");
+  assert.equal(filtersFromParams(new URLSearchParams("price=$$$&area=destin-harbor")).price, "$$$");
+  const withArea = filtersFromParams(new URLSearchParams("price=$,$$&meal=Dinner"));
+  const narrowed = restaurants.filter((item) => matches(item, { ...blank, ...withArea }));
+  assert.ok(narrowed.length > 0);
+  assert.ok(narrowed.every((item) => item.meals.includes("Dinner") && (item.price === "$" || item.price === "$$")));
+  assert.ok(narrowed.length < shown.length);
+  assert.equal(describeFilters({ ...blank, price: "$,$$" }, {}), "$, $$");
+  assert.equal(
+    viewHref("/restaurants/", { ...blank, meal: "Dinner", price: "$,$$" }),
+    "/restaurants/?meal=Dinner&price=%24%2C%24%24",
+  );
 
   const waterfront = restaurants.filter((item) => matches(item, { ...blank, waterfront: "yes" }));
   const bar = restaurants.filter((item) => matches(item, { ...blank, bar: "yes" }));
