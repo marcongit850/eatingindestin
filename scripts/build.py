@@ -2189,10 +2189,16 @@ def filter_form(areas: list[dict], cuisines: list[str], restaurants: list[dict],
     for cuisine in cuisines:
         cuisine_options.append(f'<option value="{e(cuisine)}">{e(cuisine)}</option>')
     used_prices = {restaurant["price"] for restaurant in restaurants if restaurant["price"] in HOME_PRICE_ORDER}
-    price_options = ['<option value="">Any price</option>']
+    price_boxes = []
     for price in HOME_PRICE_ORDER:
         if price in used_prices:
-            price_options.append(f'<option value="{e(price)}">{e(price)}</option>')
+            price_boxes.append(
+                f'<label class="check"><input type="checkbox" name="price" value="{e(price)}">{e(price)}</label>'
+            )
+    price_field = (
+        '<div class="field" id="price"><span>Price</span>'
+        f'<div class="checks" role="group" aria-label="Price">{"".join(price_boxes)}</div></div>'
+    )
     waterfront_count = sum(1 for restaurant in restaurants if restaurant["waterfront"])
     bar_count = sum(1 for restaurant in restaurants if restaurant["bar"])
     checks = [
@@ -2214,7 +2220,7 @@ def filter_form(areas: list[dict], cuisines: list[str], restaurants: list[dict],
         f'<label class="field"><span>Area</span><select id="area" name="area">{"".join(area_options)}</select></label>'
         f'<label class="field"><span>Meal</span><select id="meal" name="meal">{"".join(meal_options)}</select></label>'
         f'<label class="field"><span>Cuisine</span><select id="cuisine" name="cuisine">{"".join(cuisine_options)}</select></label>'
-        f'<label class="field"><span>Price</span><select id="price" name="price">{"".join(price_options)}</select></label>'
+        f"{price_field}"
         f'<div class="checks">{"".join(checks)}</div>'
         '<div class="filter-actions"><button type="submit">Apply</button><a class="clear" href="/restaurants/">Clear</a></div>'
         "</form>"
@@ -2459,15 +2465,22 @@ DIRECTORY_CHIP_BOOT = (
     "<script>!function(){var form=document.getElementById('filters');if(!form)return;"
     "var params=new URLSearchParams(location.search);"
     "form.querySelectorAll('[data-hero-field]').forEach(function(input){input.disabled=true;input.value='';});"
+    "function parts(key){var raw=params.getAll(key);var out=[];"
+    "for(var i=0;i<raw.length;i++){var bits=raw[i].split(',');"
+    "for(var j=0;j<bits.length;j++){var bit=bits[j].trim();if(bit)out.push(bit);}}return out;}"
+    "var prices=[];"
     "form.querySelectorAll('[data-hero-chip]').forEach(function(chip){"
     "var key=chip.getAttribute('data-param');"
     "var value=chip.getAttribute('data-value')||'yes';"
-    "var on=params.get(key)===value;"
+    "var on=parts(key).indexOf(value)>=0;"
     "chip.setAttribute('aria-pressed',on?'true':'false');"
     "if(!on)return;"
+    "if(key==='price'){prices.push(value);return;}"
     "var input=form.querySelector('[data-hero-field=\"'+key+'\"]');"
     "if(!input)return;input.disabled=false;input.value=value;"
     "});"
+    "if(prices.length){var price=form.querySelector('[data-hero-field=\"price\"]');"
+    "if(price){price.disabled=false;price.value=prices.join(',');}}"
     "var panel=form.querySelector('[data-hero-panel]');"
     "var toggle=form.querySelector('[data-hero-more]');"
     "if(panel&&toggle&&panel.querySelector('[aria-pressed=\"true\"]')){"
