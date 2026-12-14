@@ -33,11 +33,11 @@ def check(condition: bool, message: str) -> None:
 
 
 shown = build.published_restaurants()
-check(len(source) == 252, f"named published rows should stay at 252, got {len(source)}")
-check(len(restaurants) == len(shown) == 252, "public json should include every named published restaurant")
+check(len(source) == 253, f"named published rows should stay at 253, got {len(source)}")
+check(len(restaurants) == len(shown) == 253, "public json should include every named published restaurant")
 csv_rows = build.load_rows(ROOT / "data" / "restaurants.csv")
 blank_names = [row for row in csv_rows if build.clean_text(row.get("Status")) == "PUBLISHED" and not build.clean_text(row.get("Restaurant Name"))]
-check(len(csv_rows) == 388 and len(blank_names) == 114, "the CSV keeps 388 rows, including 114 blank stubs that stay off the site")
+check(len(csv_rows) == 389 and len(blank_names) == 114, "the CSV keeps 389 rows, including 114 blank stubs that stay off the site")
 detail_pages = list((ROOT / "restaurants").glob("*/index.html"))
 check(len(detail_pages) == len(restaurants), f"generated {len(detail_pages)} detail pages for {len(restaurants)} rows")
 check("not on the site yet" not in home and "Design preview" not in home, "homepage should not say the catalog is still a sample")
@@ -341,7 +341,7 @@ check(
     ],
     f"unexpected monogram listings: {missing_photos}",
 )
-check(len(photos) == 244, f"expected 244 restaurant photos, got {len(photos)}")
+check(len(photos) == 245, f"expected 245 restaurant photos, got {len(photos)}")
 check(build.local_listing_photo("not-a-restaurant") is None, "a slug without a dropped file should stay a monogram")
 check(build.listing_photos("sundries-general-market-sandestin") == [], "Sundries General Market has no photo folder")
 check(build.listing_photos("crafty-siren-destin-harbor") == [], "Crafty Siren has no photo folder")
