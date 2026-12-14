@@ -155,7 +155,6 @@ test("Lauren's Favorites shows only the tagged restaurants", () => {
       "McGuire's Irish Pub",
       "Ruth's Chris Steak House",
       "Seagar's Prime Steaks & Seafood",
-      "The Crab Trap Destin",
       "The Melting Pot",
     ]
   );

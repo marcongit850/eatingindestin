@@ -75,7 +75,6 @@ LAURENS_FAVORITES = (
     ("McGuire's", ("mcguires irish",)),
     ("Seagar's", ("seagar", "seagars")),
     ("Ruth's Chris", ("ruths chris", "ruth chris", "ruth kris")),
-    ("Crab Trap", ("crab trap",)),
 )
 
 # None publishes every PUBLISHED row in data/restaurants.csv.
