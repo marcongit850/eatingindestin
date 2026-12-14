@@ -136,13 +136,33 @@ check(
         "McGuire's Irish Pub",
         "Ruth's Chris Steak House",
         "Seagar's Prime Steaks & Seafood",
-        "The Crab Trap Destin",
         "The Melting Pot",
     ],
-    f"Lauren's favorites should be the five tagged listings, got {favorite_names}",
+    f"Lauren's favorites should be the four tagged listings, got {favorite_names}",
 )
-check(directory.count('data-laurens="yes"') == 5, "directory should mark exactly five Lauren's favorites")
+check(directory.count('data-laurens="yes"') == 4, "directory should mark exactly four Lauren's favorites")
 check("laurens" in site_js and "laurensFavorite" in site_js, "site.js should filter Lauren's favorites")
+crab_slug = "the-crab-trap-destin-crystal-beach"
+crab = next(item for item in restaurants if item["slug"] == crab_slug)
+catalog = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
+crab_catalog = next(item for item in catalog if item["slug"] == crab_slug)
+check(crab.get("laurensFavorite") is False, "The Crab Trap Destin should stay off Lauren's Favorites")
+check(
+    crab_catalog.get("notes", "").startswith("Temporarily closed."),
+    "The Crab Trap Destin notes should lead with the closure",
+)
+crab_page = (ROOT / "restaurants" / crab_slug / "index.html").read_text(encoding="utf-8")
+check("Temporarily closed." in crab_page, "The Crab Trap Destin listing should say it is temporarily closed")
+crab_card = directory.split(f'id="r-{crab_slug}"', 1)[1].split("</article>", 1)[0]
+check(
+    'data-laurens="no"' in crab_card and 'class="note"' in crab_card and "Temporarily closed." in crab_card,
+    "directory card should keep The Crab Trap Destin and show the closure note",
+)
+crystal = (ROOT / "areas" / "crystal-beach" / "index.html").read_text(encoding="utf-8")
+check(f'data-slug="{crab_slug}"' in crystal and "Temporarily closed." in crystal, "Crystal Beach should keep the closed listing")
+check(f"/restaurants/{crab_slug}/" in sitemap, "The Crab Trap Destin should stay in the sitemap")
+favorites_guide = (ROOT / "guides" / "laurens-favorites-destin" / "index.html").read_text(encoding="utf-8")
+check(crab_slug not in favorites_guide, "Lauren's Favorites guide should drop The Crab Trap Destin")
 check("The table" not in directory and "Narrow the guide" not in directory, "directory should drop the old heading and intro")
 build_src = (ROOT / "scripts" / "build.py").read_text(encoding="utf-8")
 check(build_src.count("def build_detail(") == 1, "restaurant profiles should come from one template function")
