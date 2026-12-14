@@ -271,6 +271,7 @@ Each profile gives the street address and a map pin. A photograph appears when t
 - [Whataburger Destin Harbor](https://www.eatingindestin.com/restaurants/whataburger-destin-harbor-destin-harbor/): 101 Harbor Blvd, Destin, FL 32541. American; Breakfast, Lunch, Dinner. Whataburger Destin Harbor is the burger restaurant at 101 Harbor Boulevard, by the Destin Harbor bridge.
 - [Whole Foods Market](https://www.eatingindestin.com/restaurants/whole-foods-market-destin-commons/): 4402 Legendary Dr, Destin, FL 32541. American; Breakfast, Lunch, Dinner. Whole Foods Market at Destin Commons has a hot bar, cafe seating, a mochi bar, and the in-store counters Lucky Catch Bar & Bites and Genji Sushi.
 - [Yaki](https://www.eatingindestin.com/restaurants/yaki-sandestin/): 108 Cannery Ln A15, Miramar Beach, FL 32550. Asian, Japanese, Sushi; Lunch, Dinner. Yaki at Baytowne Wharf serves hibachi plates and sushi.
+- [Zen Japanese Grill & Sushi Bistro](https://www.eatingindestin.com/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/): 11394 US-98 A, Miramar Beach, FL 32550. Japanese, Sushi; Lunch, Dinner. Zen Japanese Grill & Sushi Bistro serves sushi and hibachi at 11394 US-98 in Miramar Beach, on the Destin coast. It is not accepting reservations.
 
 ## Areas
 

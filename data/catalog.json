@@ -14494,5 +14494,63 @@
     ],
     "logo": null,
     "search": "yaki sandestin  baytowne wharf | sandestin asian japanese sushi lunch dinner grill sushi restaurant yaki at baytowne wharf serves hibachi plates and sushi. yaki grill sushi asian japanese fast casual sandestin baytowne wharf | sandestin $$"
+  },
+  {
+    "slug": "zen-japanese-grill-sushi-bistro-miramar-beach",
+    "name": "Zen Japanese Grill & Sushi Bistro",
+    "area": "Miramar Beach",
+    "areaSlug": "miramar-beach",
+    "subarea": "",
+    "label": "Miramar Beach | US 98",
+    "address": "11394 US-98 A, Miramar Beach, FL 32550",
+    "lat": 30.3851177,
+    "lng": -86.3625077,
+    "phone": "(850) 842-2480",
+    "website": "https://www.zenjapanesecuisine.com/",
+    "price": "",
+    "notes": "Zen Japanese Grill & Sushi Bistro serves sushi and hibachi at 11394 US-98 in Miramar Beach, on the Destin coast. It is not accepting reservations.",
+    "hours": "Mon: 11:00 AM - 2:30 PM, 4:30 PM - 9:15 PM; Tue: 11:00 AM - 2:30 PM, 4:30 PM - 9:15 PM; Wed: 11:00 AM - 2:30 PM, 4:30 PM - 9:15 PM; Thu: 11:00 AM - 2:30 PM, 4:30 PM - 9:15 PM; Fri: 11:00 AM - 2:30 PM, 4:30 PM - 9:15 PM; Sat: 11:00 AM - 9:15 PM; Sun: 11:00 AM - 9:15 PM",
+    "cuisines": [
+      "Japanese",
+      "Sushi"
+    ],
+    "meals": [
+      "Lunch",
+      "Dinner"
+    ],
+    "foods": [
+      "Sushi",
+      "Grill"
+    ],
+    "vibes": [],
+    "category": "Restaurant",
+    "outdoor": false,
+    "waterfront": false,
+    "bar": false,
+    "kids": false,
+    "music": false,
+    "laurensFavorite": false,
+    "happyDrinks": false,
+    "happyFood": false,
+    "reservations": false,
+    "groups": false,
+    "facebook": "https://www.facebook.com/zensushibistrodestin",
+    "instagram": "https://www.instagram.com/zensushibistrodestin/",
+    "photos": [
+      {
+        "id": null,
+        "src": "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/01.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/02.jpg"
+      },
+      {
+        "id": null,
+        "src": "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/03.jpg"
+      }
+    ],
+    "logo": "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/logo.png",
+    "search": "zen japanese grill & sushi bistro miramar beach  miramar beach | us 98 japanese sushi lunch dinner sushi grill restaurant zen japanese grill & sushi bistro serves sushi and hibachi at 11394 us-98 in miramar beach, on the destin coast. it is not accepting reservations. zen sushi hibachi miramar beach "
   }
 ]

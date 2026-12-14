@@ -3014,5 +3014,21 @@
   "/images/restaurants/yaki-sandestin/03.jpg": {
     "height": 650,
     "width": 1000
+  },
+  "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/01.jpg": {
+    "height": 900,
+    "width": 1600
+  },
+  "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/02.jpg": {
+    "height": 1114,
+    "width": 1600
+  },
+  "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/03.jpg": {
+    "height": 1369,
+    "width": 1600
+  },
+  "/images/restaurants/zen-japanese-grill-sushi-bistro-miramar-beach/logo.png": {
+    "height": 394,
+    "width": 633
   }
 }
