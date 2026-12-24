@@ -327,7 +327,7 @@ for (const loc of locs) {
 assert.equal(locs.includes(`${ORIGIN}/guides/`), true);
 assert.equal(locs.includes(`${ORIGIN}/guides/best-seafood-destin/`), true);
 assert.equal(locs.includes(`${ORIGIN}/list-your-restaurant/`), true);
-assert.equal(locs.length, 8 + 14 + 8 + 253);
+assert.equal(locs.length, 9 + 14 + 8 + 253);
 
 const llms = read("llms.txt");
 const llmsFull = read("llms-full.txt");
