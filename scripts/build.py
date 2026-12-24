@@ -3486,6 +3486,58 @@ def build_contact() -> None:
     )
 
 
+def build_accessibility() -> None:
+    body = (
+        '<div class="wrap page-intro">'
+        '<div class="prose">'
+        f'{crumb_nav([("Home", "/"), ("Accessibility", "/accessibility/")])}'
+        '<p class="kicker">Accessibility</p>'
+        "<h1>Accessibility Statement</h1>"
+        "<p>Eating in Destin is committed to making this website accessible to all visitors, "
+        "including those who use assistive technologies. We aim to meet the Web Content "
+        "Accessibility Guidelines (WCAG) 2.1 Level AA standard.</p>"
+        "<h2>Our commitment</h2>"
+        "<p>We work to ensure that the content and features on this site are perceivable, "
+        "operable, understandable, and robust for everyone. This includes providing text "
+        "alternatives for non-text content, sufficient color contrast, keyboard-accessible "
+        "navigation, and clearly labeled interactive elements.</p>"
+        "<h2>Known limitations</h2>"
+        "<p>We are aware that some third-party components, such as the interactive restaurant "
+        "map, may present accessibility challenges on certain devices or assistive technology "
+        "combinations. We continue to improve these areas.</p>"
+        "<h2>Feedback and assistance</h2>"
+        "<p>If you encounter a barrier, need assistance accessing content, or would like to "
+        "report an accessibility issue, please use our "
+        '<a class="text-link" href="/contact/">contact form</a>. '
+        "We review every message and will do our best to help.</p>"
+        "<p>This statement was last updated December 24, 2026.</p>"
+        "</div></div>"
+    )
+    write(
+        ROOT / "accessibility" / "index.html",
+        layout(
+            "Accessibility | Eating in Destin",
+            "Eating in Destin is committed to WCAG 2.1 Level AA accessibility. Contact us if you need assistance or want to report an issue.",
+            "/accessibility/",
+            "",
+            body,
+            json_ld(
+                graph(
+                    {
+                        "@type": "WebPage",
+                        "name": "Accessibility Statement",
+                        "url": ORIGIN + "/accessibility/",
+                        "isPartOf": {"@id": ORIGIN + "/#website"},
+                        "description": "Eating in Destin accessibility statement and contact information.",
+                    },
+                    breadcrumbs([("Home", "/"), ("Accessibility", "/accessibility/")]),
+                )
+            ),
+            include_js=False,
+        ),
+    )
+
+
 def listing_star() -> str:
     return ' <abbr title="required">*</abbr>'
 
@@ -3738,6 +3790,7 @@ def build_sitemap(restaurants: list[dict], areas: list[dict], guides: list[dict]
         ("/guides/", site_date),
         ("/about/", site_date),
         ("/contact/", site_date),
+        ("/accessibility/", site_date),
         (LISTING_PAGE, site_date),
     ]
     for guide in guides:
@@ -3939,6 +3992,7 @@ def main() -> None:
     guides = build_guides(restaurants, areas)
     build_about()
     build_contact()
+    build_accessibility()
     build_account_pages()
     build_list_restaurant(areas, cuisines, foods)
     build_404()
